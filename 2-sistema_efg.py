@@ -3,7 +3,7 @@
 # ESCOLA DO FUTURO DE GOIÁS (EFG) - SISTEMA INTEGRADO
 # Desenvolvedores: Alunos do Técnico em Dev Web e Mobile II
 # =====================================================================
-
+#teste
 # 1. Criamos a nossa "Fôrma" (Classe)
 class Aluno:
     # O método __init__ é o CONSTRUTOR. Ele cria o objeto na memória.
