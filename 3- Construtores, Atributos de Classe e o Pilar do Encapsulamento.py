@@ -57,6 +57,8 @@ if __name__ == "__main__":
     aluno_1.__nota = 25.0  # O Python gera uma nova variável dinâmica na memória, mas não altera a real __nota do objeto
     print(f"Nota lida via property após tentativa direta: {aluno_1.nota}") # Mantém 8.5!
 
+    #TESTE
+    
     # Tentativa 2: Alterar pelo setter passando uma nota impossível
     aluno_1.nota = 15.0    # O setter intercepta o valor inválido e rejeita
     aluno_1.nota = 9.8     # O setter aceita, pois está dentro da faixa válida (0 a 10)
